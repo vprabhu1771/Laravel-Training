@@ -20,3 +20,16 @@ https://laravel-news.com/laravel-nova-inline-select
 ```
 https://laravel-news.com/direct-printing-for-laravel-apps
 ```
+
+
+```
+https://laravel-news.com/laravel-vouchers
+```
+
+```
+https://laravel-news.com/laratables
+```
+
+```
+https://laravel-news.com/accountant-laravel-package
+```
